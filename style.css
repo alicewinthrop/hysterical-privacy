@@ -1,0 +1,20 @@
+@font-face { font-family: Outfit; src: url(Outfit.ttf) format("truetype"); font-weight: 100 900; font-display: swap; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; color: #16243F; background: #FAFAF8;
+  background-image: radial-gradient(420px at 0 0, #FFE9C4, transparent), radial-gradient(420px at 100% 0, #CFE8F3, transparent);
+  background-repeat: no-repeat;
+  font: 400 1.0625rem/1.6 Outfit, system-ui, sans-serif;
+}
+main { max-width: 38rem; margin: 0 auto; padding: 3rem 1.5rem 5rem; }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; margin-bottom: 3rem; }
+.logo { display: block; height: 2.75rem; width: auto; }
+nav { display: flex; gap: 1.5rem; }
+nav a { color: #45535A; text-decoration: none; padding: .6rem 0; }
+nav a:hover, nav a[aria-current] { color: #16243F; text-decoration: underline; text-underline-offset: .3em; }
+h1 { font-size: 2.25rem; line-height: 1.15; font-weight: 500; margin: 0 0 .5rem; text-wrap: balance; }
+h2 { font-size: 1.25rem; line-height: 1.3; font-weight: 500; margin: 2.5rem 0 .5rem; }
+p { margin: 0 0 1rem; }
+.date { color: #45535A; }
+.lead { font-size: 1.25rem; line-height: 1.5; margin-top: 1.5rem; }
+a { color: #2C4479; }
