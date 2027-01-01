@@ -18,3 +18,12 @@ p { margin: 0 0 1rem; }
 .date { color: #45535A; }
 .lead { font-size: 1.25rem; line-height: 1.5; margin-top: 1.5rem; }
 a { color: #2C4479; }
+.status { color: #45535A; }
+.home .phone { display: block; width: min(19rem, 100%); height: auto; margin: 2.5rem auto 3rem; }
+@media (min-width: 56rem) {
+  .home main { max-width: 62rem; display: grid; grid-template-columns: 1fr 21rem; column-gap: 5rem; grid-template-rows: auto auto 1fr; }
+  .home header { grid-column: 1 / -1; }
+  .home h1 { font-size: 2.75rem; }
+  .home .phone { grid-column: 2; grid-row: 2 / span 2; width: 100%; margin: 0; align-self: start; }
+  .home .intro, .home .details { grid-column: 1; }
+}
